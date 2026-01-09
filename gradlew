@@ -1,6 +1,6 @@
 build.gradle
 settings.gradle
-src/
 gradlew
 gradlew.bat
-gradle/
+gradle/        ← this is a folder
+src/           ← this is a folder
